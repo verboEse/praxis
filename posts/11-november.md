@@ -8,8 +8,8 @@ slug: "november-tipps-sicher-und-gesund-durch-die-kalte-jahreszeit"
 excerpt: "Nässe, Dunkelheit und erste Fröste stellen Hunde, Katzen und kleine Heimtiere im November vor besondere Herausforderungen. Mit diesen Tipps bleiben Ihre Tiere gesund und gut geschützt [&hellip;]"
 categories:
   - 10
-featured_media: 142
-published: false
+featured_media: 143
+published: true
 ---
 
 Im November werden die Tage merklich kürzer, die Wege nasser und die ersten Nächte frostig. Für Hunde, Katzen, Kaninchen und Meerschweinchen bedeutet das eine Umstellung im Alltag. Mit etwas Vorbereitung lassen sich Spaziergänge, Fütterung und Ruhezeiten gut an die kalte Jahreszeit anpassen.
