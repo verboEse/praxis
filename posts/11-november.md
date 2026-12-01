@@ -9,7 +9,7 @@ excerpt: "Nässe, Dunkelheit und erste Fröste stellen Hunde, Katzen und kleine 
 categories:
   - 10
 featured_media: 143
-published: true
+published: false
 ---
 
 Im November werden die Tage merklich kürzer, die Wege nasser und die ersten Nächte frostig. Für Hunde, Katzen, Kaninchen und Meerschweinchen bedeutet das eine Umstellung im Alltag. Mit etwas Vorbereitung lassen sich Spaziergänge, Fütterung und Ruhezeiten gut an die kalte Jahreszeit anpassen.

@@ -52,8 +52,8 @@ Per GPS werden dir passende Anlaufstellen in deiner Nähe angezeigt: Tierklinike
 
 Verfügbar für iOS & Android. Keine Registrierung, keine Werbung, keine Kosten.
 
-- [App Store (iOS)](https://apps.apple.com)
-- [Google Play (Android)](https://play.google.com)
+- [App Store (iOS)](https://apps.apple.com/de/app/wildtier-sos/id6749958642)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=de.initree.wildtiersos)
 - [Web-App öffnen](https://www.wildtier-sos.de)
 
 ## Kontakt & Partner
