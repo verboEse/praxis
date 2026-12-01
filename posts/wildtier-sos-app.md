@@ -7,17 +7,21 @@ type: "post"
 slug: "wildtier-sos-app-fuer-wildtier-notfaelle"
 excerpt: "Du hast ein Wildtier gefunden und bist unsicher, ob es Hilfe braucht? Mit der kostenlosen Wildtier-SOS-App hast du alle wichtigen Informationen direkt zur Hand – übersichtlich gebündelt, mit SOS-Funktion, Tutorials und GPS-Anlaufstellenfinder. Entwickelt mit fachlicher Unterstützung der TiHo Hannover."
 categories: []
-featured_media: 291
+featured_media: 293
 published: true
 ---
 
 Du hast ein Wildtier gefunden und bist unsicher, ob es Hilfe braucht? Mit **Wildtier-SOS** hast du alle wichtigen Informationen direkt zur Hand – übersichtlich gebündelt in einer App. **Finden. Informieren. Retten.**
+
+![Hand hält Smartphone mit Wildtier-SOS App](/assets/images/wildtier-sos-hand-phone.png)
 
 ## Warum Wildtier-SOS?
 
 Jedes Jahr finden tausende Menschen in Deutschland Wildtiere – Jungvögel aus dem Nest, Igel am Tag, Fledermäuse im Haus, Rehkitze im hohen Gras. Die meisten wissen nicht: Braucht dieses Tier wirklich Hilfe? Oder schadet ein Eingreifen mehr als es nützt?
 
 **Wildtier-SOS** schließt genau diese Lücke. Die App wurde entwickelt, damit Laien in Stresssituationen schnell, sicher und rechtssicher entscheiden können – mit fachlicher Unterstützung der **Tierärztlichen Hochschule Hannover** und der **Klinik für Vögel und Reptilien**.
+
+![QR-Code zum Download der Wildtier-SOS App](/assets/images/wildtier-sos-qrcode.png)
 
 ## Drei Funktionen – ein Ziel
 
@@ -44,13 +48,9 @@ Per GPS werden dir passende Anlaufstellen in deiner Nähe angezeigt: Tierklinike
 - Jahreszeitliche Hinweise (Jungtiere, Winter)
 - Rechtliches: Was darf ich, was nicht?
 
-![Hand hält Smartphone mit Wildtier-SOS App](/assets/images/wildtier-sos-hand-phone.png)
-
 ## Jetzt kostenlos downloaden
 
 Verfügbar für iOS & Android. Keine Registrierung, keine Werbung, keine Kosten.
-
-![QR-Code zum Download der Wildtier-SOS App](/assets/images/wildtier-sos-qrcode.png)
 
 - [App Store (iOS)](https://apps.apple.com)
 - [Google Play (Android)](https://play.google.com)
