@@ -294,5 +294,29 @@
     "alt": "Wildtier-SOS: Finden. Informieren. Retten. - App für Wildtier-Notfälle",
     "caption": "",
     "description": ""
+  },
+  {
+    "id": 291,
+    "title": "Wildtier-SOS Igel",
+    "url": "/assets/images/wildtier-sos-igel.png",
+    "alt": "Igel als Symbol für Wildtiere in Not",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": 292,
+    "title": "Wildtier-SOS QR-Code",
+    "url": "/assets/images/wildtier-sos-qrcode.png",
+    "alt": "QR-Code zum Download der Wildtier-SOS App",
+    "caption": "",
+    "description": ""
+  },
+  {
+    "id": 293,
+    "title": "Wildtier-SOS Handy",
+    "url": "/assets/images/wildtier-sos-hand-phone.png",
+    "alt": "Hand hält Smartphone mit Wildtier-SOS App",
+    "caption": "",
+    "description": ""
   }
 ]

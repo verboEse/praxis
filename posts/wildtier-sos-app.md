@@ -7,7 +7,7 @@ type: "post"
 slug: "wildtier-sos-app-fuer-wildtier-notfaelle"
 excerpt: "Du hast ein Wildtier gefunden und bist unsicher, ob es Hilfe braucht? Mit der kostenlosen Wildtier-SOS-App hast du alle wichtigen Informationen direkt zur Hand – übersichtlich gebündelt, mit SOS-Funktion, Tutorials und GPS-Anlaufstellenfinder. Entwickelt mit fachlicher Unterstützung der TiHo Hannover."
 categories: []
-featured_media: 290
+featured_media: 291
 published: true
 ---
 
@@ -44,9 +44,13 @@ Per GPS werden dir passende Anlaufstellen in deiner Nähe angezeigt: Tierklinike
 - Jahreszeitliche Hinweise (Jungtiere, Winter)
 - Rechtliches: Was darf ich, was nicht?
 
+![Hand hält Smartphone mit Wildtier-SOS App](/assets/images/wildtier-sos-hand-phone.png)
+
 ## Jetzt kostenlos downloaden
 
 Verfügbar für iOS & Android. Keine Registrierung, keine Werbung, keine Kosten.
+
+![QR-Code zum Download der Wildtier-SOS App](/assets/images/wildtier-sos-qrcode.png)
 
 - [App Store (iOS)](https://apps.apple.com)
 - [Google Play (Android)](https://play.google.com)
