@@ -14,7 +14,7 @@ Besuche beim Tierarzt sind im Allgemeinen für Ihr Tier und vielleicht auch für
 
 Haustiere, ob Hunde, Katzen, Mäuse, Hasen, Kaninchen, Meerschweinchen oder Vögel, sind unsere treuesten Begleiter, Spielkameraden und geliebte Familienmitglieder. Die optimale **Vorsorge**, die gründliche **Diagnostik** und die **Behandlung** sowie eine ausführliche **Beratung** sind für uns selbstverständlich. Die Gesundheit ihrer Tiere liegt uns am Herzen. Wir kümmern uns gerne um Ihre Haustiere.
 
-![Tierarzt mit Hund](/assets/images/pexels-jose-eduardo-lopez-474478-26923889.jpg)
+![Tierarzt mit Hund](/assets/images/pexels-ioan-dan-plesa-75309815-19650701.jpg)
 
 Bitte vereinbaren Sie nach Möglichkeit im Vorfeld einen **Termin**, um die Wartezeit für Sie und Ihr Tier so kurz wie möglich zu halten. Kunden ohne vorherige Anmeldung müssen leider mit längeren Wartezeiten rechnen!
 
