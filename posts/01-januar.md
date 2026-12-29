@@ -1,11 +1,11 @@
 ---
 title: "Gesund durch den Januar: Pflegetipps für Katzen und Hunde"
-date: "2026-01-01T07:55:00.000Z"
-modified: "2026-02-20T20:46:38.000Z"
+date: "2027-01-01T07:55:00.000Z"
+modified: "2026-12-29T12:00:00.000Z"
 status: "publish"
 type: "post"
 slug: "gesund-durch-den-januar-pflegetipps-fuer-katzen-und-hunde"
-excerpt: "Liebe Tierfreunde, herzlich willkommen zum ersten Monats-Beitrag des Jahres! Im Januar stehen nicht nur wir Menschen vor Herausforderungen, sondern auch unsere pelzigen Begleiter. Damit Sie Ihre Katzen und Hunde bestmöglich unterstützen können, haben wir praxisnahe Tipps für Sie zusammengestellt. 1. Winterfellpflege: Schützen Sie Ihr Haustier vor Kälte Im Januar ist es besonders wichtig, das Winterfell [&hellip;]"
+excerpt: "Silvesterreste, Streusalz und lange Dunkelheit: Mit diesen Tipps kommen Hunde und Katzen sicher und gesund ins neue Jahr."
 categories:
   - 10
 featured_media: 143
@@ -14,31 +14,35 @@ published: false
 
 Liebe Tierfreunde,
 
-herzlich willkommen zum ersten Monats-Beitrag des Jahres! Im Januar stehen nicht nur wir Menschen vor Herausforderungen, sondern auch unsere pelzigen Begleiter. Damit Sie Ihre Katzen und Hunde bestmöglich unterstützen können, haben wir praxisnahe Tipps für Sie zusammengestellt.
+willkommen im neuen Jahr! Nach dem Trubel der Feiertage bringt der Januar Frost, Streusalz und lange Dunkelheit mit sich. Mit ein paar einfachen Gewohnheiten kommen Ihre Katzen und Hunde gut durch diese Wochen.
 
-**1\. Winterfellpflege: Schützen Sie Ihr Haustier vor Kälte**
+### Nach Silvester: Ruhe und ein wachsamer Blick
 
-Im Januar ist es besonders wichtig, das Winterfell Ihrer Tiere gut zu pflegen. Bürsten Sie regelmäßig lose Haare aus dem Fell, um die Isolationsfähigkeit zu erhalten. Achten Sie dabei auf empfindliche Stellen wie Pfoten und Bauch, um Verfilzungen zu vermeiden.
+*   **Auf Spaziergängen:** Reste von Böllern und Raketen können Verletzungen verursachen und beim Verschlucken krank machen. Lassen Sie Ihren Hund nichts davon aufnehmen.
+*   **Nach dem Lärm:** Manche Tiere sind noch Tage später schreckhaft. Führen Sie Ihren Hund dann an einer gut sitzenden Leine und bieten Sie Ihrer Katze einen ruhigen Rückzugsort. Hält die Angst an, sprechen Sie uns an.
+*   **Für den Ernstfall:** Ein Mikrochip hilft bei der Suche nur, wenn er registriert ist, zum Beispiel bei TASSO oder FINDEFIX. Prüfen Sie, ob Ihre Kontaktdaten dort noch aktuell sind.
 
-![](/assets/images/PhotoReal_A_playful_Golden_Retriever_waiting_for_his_human_to_2.jpg)
+### Winterfell und Pfoten pflegen
 
-**2\. Ernährung im Winter: Energiebedarf anpassen**
+Bürsten Sie Ihr Tier regelmäßig, denn ein gepflegtes Fell ohne Verfilzungen wärmt besser. Achten Sie dabei auf empfindliche Stellen wie Bauch und Pfoten. Nach dem Spaziergang spülen Sie Streusalz und Splitt am besten mit lauwarmem Wasser von den Pfoten und trocknen diese gut ab.
 
-Kalte Temperaturen erfordern mehr Energie für aktive Begleiter. Passen Sie die Futtermenge an und wählen Sie hochwertiges Futter, das den passenden Bedarf an Nährstoffen deckt. Freigänger verbrauchen jetzt mehr Energie, während die gemütlichen „Couch-Potatoes“ eher weniger benötigen. Vergessen Sie nicht, Ihrem Haustier genügend frisches Wasser bereitzustellen, um Austrocknung vorzubeugen.
+![Ein Golden Retriever wartet aufmerksam auf seinen Menschen.](/assets/images/PhotoReal_A_playful_Golden_Retriever_waiting_for_his_human_to_2.jpg)
 
-**3\. Sicherheit im Dunkeln: Reflektierende Accessoires für Spaziergänge**
+### Fressen und Trinken: Das Gewicht im Blick
 
-Die Tage sind kurz, und Spaziergänge finden oft im Dunkeln statt. Investieren Sie in reflektierende Halsbänder oder Leinen, um die Sichtbarkeit Ihres Hundes zu erhöhen. Sollte Ihre Katze ein Halsband tragen, denken Sie auch hier über bessere Sichtbarkeit nach. Das minimiert das Risiko von Unfällen und sorgt für eine sichere Rückkehr nach Hause.
+Nach den Feiertagen lohnt sich ein Gang auf die Waage. Richten Sie die Futtermenge nach Aktivität und Körperzustand Ihres Tieres, nicht allein nach der Jahreszeit: Ein Freigänger, der viel draußen unterwegs ist, braucht mehr Energie als ein gemütlicher Stubentiger. Frisches Wasser sollte immer bereitstehen und draußen nicht einfrieren.
 
-![](/assets/images/PhotoReal_Cat_outside_in_the_dark_with_reflective_collar_The_c_1.jpg)
+### Sicher durch die Dunkelheit
 
-Aktionstag „Liebe-dein-Haustier“
+Reflektierende Elemente an Geschirr oder Leine und eine funktionierende Leuchte machen Ihren Hund im Straßenverkehr besser sichtbar. Trägt Ihre Katze ein Halsband, sollte es unbedingt einen Sicherheitsverschluss haben, der sich öffnet, falls sie damit hängen bleibt.
 
-Am 20. Februar feiern wir den internationalen „Liebe-Dein-Haustier“-Tag. Eine Gelegenheit, unsere Liebe und Verbindung zu unseren Tieren zu feiern. Verwöhnen Sie Ihr Haustier an diesem Tag mit extra Zuneigung, Spielzeit und vielleicht einem besonderen Leckerbissen!
+![Eine Katze mit reflektierendem Halsband in der Dunkelheit.](/assets/images/PhotoReal_Cat_outside_in_the_dark_with_reflective_collar_The_c_1.jpg)
 
-Erfahren Sie mehr über den [Tag der Liebe zu Haustieren](https://www.zooroyal.de/magazin/zoo-mix/8-fakten-zum-liebe-dein-haustier-tag/) und entdecken Sie, wie Menschen weltweit ihre treuen Gefährten ehren.
+### Guter Vorsatz: Vorsorge planen
 
-Wir hoffen, diese Tipps helfen Ihnen, die Bedürfnisse Ihrer Lieblinge im Januar besser zu verstehen. Bleiben Sie warm und genießen Sie die gemeinsame Zeit mit Ihren vierbeinigen Freunden!
+Der Jahresbeginn ist ein guter Anlass, Impfpass und Parasitenschutz zu prüfen. Bei älteren oder chronisch kranken Tieren kann außerdem ein Gesundheitscheck sinnvoll sein. Vereinbaren Sie dafür gerne telefonisch einen Termin bei uns.
+
+Wir wünschen Ihnen und Ihren vierbeinigen Begleitern einen gesunden Start ins neue Jahr!
 
 Ihr Praxisteam
 
