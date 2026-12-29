@@ -5,7 +5,7 @@ modified: "2024-08-26T12:07:21.000Z"
 status: "publish"
 type: "page"
 slug: "impressum"
-excerpt: "TierarztpraxisAnne Dreyer-CiszweskiKnetterhauser Straße 2633775 Versmold Telefon: (0 54 23) 4 39 56 06 eMail:&nbsp;&nbsp; UStID: 351/5037/2275 (Finanzamt Gütersloh) Wir gehören zur&nbsp;Landestierärztekammer&nbsp;Westfalen-Lippe&nbsp;(Meyerbeerstr. 21, 48136 Münster) und unterliegen als Tierärzte mit deutscher Approbation der Berufsordnung dieser Kammer.Die Bezeichnung Tierärztin / Tierarzt wurde verliehen in Deutschland. Wir unterliegen der Bundes-Tierärzteordnung (in der Fassung der Bekanntmachung vom 20. November [&hellip;]"
+excerpt: "Impressum der Kleintierpraxis Versmold: Anschrift, Kontakt und berufsrechtliche Angaben."
 ---
 
 Tierarztpraxis  

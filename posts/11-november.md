@@ -5,7 +5,7 @@ modified: "2026-10-01T07:55:00.000Z"
 status: "publish"
 type: "post"
 slug: "november-tipps-sicher-und-gesund-durch-die-kalte-jahreszeit"
-excerpt: "Nässe, Dunkelheit und erste Fröste stellen Hunde, Katzen und kleine Heimtiere im November vor besondere Herausforderungen. Mit diesen Tipps bleiben Ihre Tiere gesund und gut geschützt [&hellip;]"
+excerpt: "Nässe, Dunkelheit und erste Fröste fordern Hunde, Katzen und kleine Heimtiere. Mit diesen Tipps bleiben Ihre Tiere gesund und gut geschützt."
 categories:
   - 10
 featured_media: 143

@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:38.000Z"
 status: "publish"
 type: "post"
 slug: "tipps-fuer-den-monat-juli-sommerfreuden-und-sicherheit-fuer-ihre-haustiere"
-excerpt: "Willkommen im Juli! Die warmen Sommertage laden uns zu zahlreichen Aktivitäten im Freien ein. Doch wie können wir sicherstellen, dass unsere geliebten Kleintiere, insbesondere Hunde und Katzen, diese Zeit genauso genießen wie wir? Hier sind einige nützliche Tipps und Ratschläge für Tierhalter, um den Sommer sicher und angenehm zu gestalten. Spezielle Tage im Juli Wussten [&hellip;]"
+excerpt: "Reisen in den Sommerferien, Pflege an warmen Tagen und der Tag des Mischlingshundes: unsere Tipps für den Juli."
 categories:
   - 10
 tags:

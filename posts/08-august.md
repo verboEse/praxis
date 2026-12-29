@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:38.000Z"
 status: "publish"
 type: "post"
 slug: "august-spaetsommer-geniessen-wohlbefinden-fuer-ihr-tier-erhalten"
-excerpt: "Willkommen im August! Der Spätsommer bringt oft noch viele warme Tage, aber auch erste Anzeichen des nahenden Herbstes. Für unsere Haustiere – ob Hund, Katze oder Heimtier – ist jetzt die richtige Zeit, um ihnen einen möglichst angenehmen Ausklang des Sommers zu ermöglichen. Wir haben wieder einige hilfreiche Tipps und Hinweise für Sie zusammengestellt. Besonderer [&hellip;]"
+excerpt: "Internationaler Katzentag, Eingewöhnen nach dem Urlaub, Wespensaison und Fellwechsel: unsere Tipps für den August."
 categories:
   - 10
 tags:
