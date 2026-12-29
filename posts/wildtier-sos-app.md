@@ -13,7 +13,7 @@ published: true
 
 Du hast ein Wildtier gefunden und bist unsicher, ob es Hilfe braucht? Mit **Wildtier-SOS** hast du alle wichtigen Informationen direkt zur Hand – übersichtlich gebündelt in einer App. **Finden. Informieren. Retten.**
 
-![Hand hält Smartphone mit Wildtier-SOS App](/assets/images/wildtier-sos-hand-phone.png)
+![Hand hält Smartphone mit Wildtier-SOS App](/assets/images/wildtier-sos-hand-phone.jpg)
 
 ## Warum Wildtier-SOS?
 
