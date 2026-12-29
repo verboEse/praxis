@@ -94,13 +94,6 @@ This will:
 2. Scan all generated HTML files
 3. Report any aria-hidden violations
 
-### Lint Source Files
-```bash
-npm run lint
-```
-
-This checks template files and JavaScript for accessibility violations during development.
-
 ### Full Validation
 ```bash
 npm run validate
