@@ -31,6 +31,7 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 - Frontmatter wie in bestehenden Dateien; bei Inhaltsänderungen `modified` aktualisieren.
 - `excerpt` (Karussell, Meta-Description): kurzer, vollständiger Satz ohne HTML-Entities wie `[&hellip;]`.
 - Barrierefreiheit: `ACCESSIBILITY.md` (genau ein `<main>`, nichts Fokussierbares in `aria-hidden`).
-- Datenschutz: Vercel Speed Insights nur nach Einwilligung (`assets/js/consent.js`); neue externe Dienste nur nach Rücksprache.
+- Datenschutz: kein Tracking, keine Cookies. Externe Inhalte erst nach Klick laden (Karte: `.map-consent` + `assets/js/map.js`); neue externe Dienste nur nach Rücksprache und mit Abschnitt in der Datenschutzerklärung.
+- `vercel.json` leitet alte WordPress-URLs weiter; bei geänderten Slugs ergänzen.
 - Feature-Branch (`feat/…`, `fix/…`) + PR gegen `main`, Conventional Commits. Produktion: Vercel; Branch `preview` → GitHub Pages.
 - Größere Änderungen optional per OpenSpec (`openspec/`, Skills in `.github/skills/`).

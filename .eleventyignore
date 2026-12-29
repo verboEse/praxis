@@ -2,3 +2,6 @@
 .github/**
 .vercel/**
 AGENTS.md
+README.md
+ACCESSIBILITY.md
+openspec/**
