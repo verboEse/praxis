@@ -5,7 +5,7 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 ## Befehle
 - pnpm verwenden (Version in `package.json`); maßgeblich ist `pnpm-lock.yaml`. CI: Node 20.
 - `pnpm start` (Dev-Server), `pnpm build` (→ `_site/`), `pnpm test` (node:test), `pnpm validate` (Build + a11y-Check)
-- Vor Abschluss: `pnpm test && pnpm validate`. `pnpm lint` ist defekt (`eslint-html-parser` fehlt).
+- Vor Abschluss: `pnpm test && pnpm validate`.
 
 ## Struktur
 - `pages/*.md`, `posts/*.md`: Inhalte; Layout und Permalink (aus `slug`) kommen aus `pages.json`/`posts.json`
@@ -21,7 +21,6 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 - `featured_media` ist eine ID aus `_data/media.json`. Neues Bild: Datei nach `assets/images/`, Eintrag mit neuer ID und deutschem `alt`.
 - Eleventy rendert jede `.md` im Repo als öffentliche Seite: interne Dateien in `.eleventyignore` aufnehmen.
 - Interne Links root-relativ; in Templates mit `| url` (Preview läuft unter `/praxis/`).
-- `export` und `download-images` sind Altlasten der WordPress-Migration: nicht ausführen, sie können Inhalte überschreiben.
 
 ## Monatsbeiträge
 - `posts/01-januar.md` … `12-dezember.md`, Zuordnung in `monthly-publication.config.json`; genau einer ist aktiv.
