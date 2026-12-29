@@ -31,6 +31,9 @@ export default function (eleventyConfig) {
     });
   });
 
+  // Footer year; the monthly publication commit rebuilds the site on January 1st
+  eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
+
   // Copy assets to output
   eleventyConfig.addPassthroughCopy("assets");
 
