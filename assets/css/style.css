@@ -118,6 +118,10 @@ body {
   border-bottom-color: #8f3131;
 }
 
+.nav-menu > li > a {
+  white-space: nowrap;
+}
+
 .submenu-indicator {
   font-size: 0.8rem;
 }
@@ -627,6 +631,14 @@ a[href^="tel:"]:focus {
   border-bottom: 2px solid #eee;
 }
 
+/* Long German compounds must not widen narrow screens */
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
 .post-header h1,
 .page-header h1 {
   font-size: 2.5rem;
@@ -815,6 +827,8 @@ footer {
 
 .footer-text {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 1rem;
   color: #666;
@@ -836,11 +850,18 @@ footer {
 }
 
 .footer-logo {
+  max-width: 100%;
   max-height: 60px;
   width: auto;
   height: auto;
 }
 
+/* Call button in the header, phones only */
+.header-call {
+  display: none;
+}
+
+/* Map: loaded only after a click */
 .map-consent {
   display: flex;
   flex-direction: column;
@@ -881,8 +902,20 @@ footer {
   border: 0;
 }
 
+/* Six menu entries need less padding on narrower screens */
+@media (min-width: 769px) and (max-width: 1199px) {
+  .logo-area { gap: 0.75rem; }
+  .logo { height: 56px; }
+  .site-title { font-size: 1.25rem; }
+  .site-tagline { font-size: 0.85rem; }
+  .nav-menu a { padding: 0.75rem 0.6rem; }
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
+  :root {
+    --header-vertical-padding: 0.75rem;
+  }
   .header-content {
     flex-wrap: wrap;
   }
@@ -891,9 +924,8 @@ footer {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    margin-left: auto;
-    margin-top: 0.5rem;
-    padding: 0.6rem 0.9rem;
+    margin-left: 0.5rem;
+    padding: 0.6rem 0.8rem;
     border: 1px solid #d8d8d8;
     border-radius: 6px;
     background: #fff;
@@ -938,21 +970,43 @@ footer {
   }
 
   .logo-area {
-    flex-direction: column;
-    text-align: center;
-    gap: 1rem;
+    flex: 1;
+    min-width: 0;
+    gap: 0.6rem;
   }
 
   .logo {
-    height: 60px;
+    height: 44px;
   }
 
   .site-title {
-    font-size: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.25;
   }
 
-  .logo-text {
-    display: none;
+  .site-tagline {
+    margin: 0;
+    font-size: 0.8rem;
+  }
+
+  /* two classes, so that the global a[href^="tel:"] colour does not win */
+  .site-header .header-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    background: #8f3131;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .site-header .header-call:hover,
+  .site-header .header-call:focus {
+    background: #6f2525;
+    color: #fff;
   }
 
   .nav-menu {
@@ -1014,6 +1068,20 @@ footer {
   .footer-content {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-call span,
+  .menu-toggle-text {
+    display: none;
+  }
+
+  .header-call,
+  .menu-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
   }
 }
 
