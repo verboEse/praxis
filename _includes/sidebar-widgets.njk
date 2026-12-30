@@ -40,7 +40,8 @@
       <p class="emergency-phone">
         <a href="tel:{{ site.emergency.phoneRaw }}"><strong>{{ site.emergency.phone }}</strong></a>
       </p>
-      <p class="emergency-note">(kostenpflichtig, nicht aus allen Netzen erreichbar)</p>
+      <p class="emergency-price">{{ site.emergency.price }}</p>
+      <p class="emergency-note">(nicht aus allen Netzen erreichbar)</p>
       <p><strong>Zeiten des Notdienstes:</strong></p>
       <ul class="hours-list">
         {% for slot in site.emergency.hours %}<li>{{ slot }}</li>

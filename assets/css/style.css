@@ -339,7 +339,7 @@ a[href^="tel:"]:focus {
   text-align: center;
   font-size: 1.3rem;
   font-weight: bold;
-  margin: 1rem 0;
+  margin: 1rem 0 0.25rem;
   color: #333;
 }
 
@@ -377,12 +377,20 @@ a[href^="tel:"]:focus {
   color: #555;
 }
 
+/* § 109 TKG: the price has to be clearly visible next to the 0900 number */
+.widget .emergency-price {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
 .emergency-note {
   text-align: center;
   font-size: 0.85rem;
   color: #666;
   font-style: italic;
-  margin-top: 0.5rem;
+  margin-top: 0;
 }
 
 /* Posts Grid */
