@@ -35,6 +35,8 @@ E-Mail: <span id="email-obfuscated">Bitte JavaScript aktivieren</span>
 	})();
 </script>
 
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE290916295
+
 ### Berufsrechtliche Angaben
 
 Gesetzliche Berufsbezeichnung: Tierärztin, verliehen in der Bundesrepublik Deutschland
