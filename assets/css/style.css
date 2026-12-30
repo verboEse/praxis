@@ -352,6 +352,31 @@ a[href^="tel:"]:focus {
   text-decoration: underline;
 }
 
+.widget ul.hours-list {
+  margin-bottom: 0.75rem;
+}
+
+.widget ul.hours-list:last-child {
+  margin-bottom: 0;
+}
+
+.widget ul.hours-list li {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 1.6;
+}
+
+/* aligned with the text behind the contact icons */
+.phone-hours {
+  margin-left: 2rem;
+}
+
+.widget .phone-hours-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
 .emergency-note {
   text-align: center;
   font-size: 0.85rem;

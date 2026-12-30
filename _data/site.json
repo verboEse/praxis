@@ -14,19 +14,16 @@
     "phoneRaw": "05423-4395606",
     "phoneInternational": "+4954234395606"
   },
-  "opening_hours": [
-    {
-      "days": "Montag - Freitag",
-      "time": "Nach Vereinbarung"
-    },
-    {
-      "days": "Samstag",
-      "time": "Nach Vereinbarung"
-    }
+  "phoneHours": [
+    "Mo–Fr 9–12 Uhr",
+    "Mo, Di, Do, Fr 16–18 Uhr"
   ],
   "emergency": {
-    "title": "Im Notfall",
-    "phone": "(0 54 23) 4 39 56 06",
-    "phoneRaw": "05423-4395606"
+    "phone": "0900 / 190 90 96",
+    "phoneRaw": "09001909096",
+    "hours": [
+      "Mo–Fr 18–22 Uhr",
+      "Sa, So, Feiertage 8–22 Uhr"
+    ]
   }
 }

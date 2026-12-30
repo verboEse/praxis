@@ -15,7 +15,9 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 - `assets/`: wird 1:1 kopiert; ein Stylesheet: `assets/css/style.css`
 
 ## Fallstricke
-- Sidebar-Widgets sind in `index.njk`, `page.njk` und `post.njk` dupliziert: immer alle drei ändern.
+- Sidebar-Widgets stehen in `_includes/sidebar-widgets.njk` (eingebunden in `index.njk`, `page.njk`, `post.njk`); Zeiten und Notdienstdaten in `_data/site.json`.
+- `phoneHours` sind Telefonzeiten zur Terminvergabe, keine Sprechzeiten: nie als Sprech- oder Öffnungszeiten bezeichnen, auch nicht in strukturierten Daten.
+- Bei der Notdienstnummer keine Preisangabe (Wunsch der Praxis, der Preis wird am Telefon angesagt).
 - Navigation ist in `base.njk` fest verdrahtet: neue Seiten dort eintragen.
 - `published: false` blendet Posts nur aus Listen/Karussell aus; die Seite bleibt per URL erreichbar.
 - `featured_media` ist eine ID aus `_data/media.json`. Neues Bild: Datei nach `assets/images/`, Eintrag mit neuer ID und deutschem `alt`.
