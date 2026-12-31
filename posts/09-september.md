@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:38.000Z"
 status: "publish"
 type: "post"
 slug: "tipps-fuer-den-september-so-bereiten-sie-ihre-haustiere-auf-den-herbst-vor"
-excerpt: "So bereiten Sie Ihre Haustiere auf den Herbst vor. Der September ist da, und mit ihm kommen kühlere Temperaturen und kürzere Tage. Für Haustierbesitzer ist dies die ideale Zeit, um die Pflegegewohnheiten anzupassen und sicherzustellen, dass Ihre Lieblinge gut auf den Herbst vorbereitet sind. Ob Hund, Katze oder Kaninchen – hier sind einige hilfreiche Tipps, [&hellip;]"
+excerpt: "Kühlere Tage, passende Fütterung und Vorsorge: So bereiten Sie Hund, Katze und Kaninchen auf den Herbst vor."
 categories:
   - 10
 featured_media: 203

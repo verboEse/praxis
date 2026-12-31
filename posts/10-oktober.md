@@ -5,7 +5,7 @@ modified: "2026-10-01T07:55:00.000Z"
 status: "publish"
 type: "post"
 slug: "oktober-herbsttipps-fuer-ein-sicheres-und-gesundes-tier"
-excerpt: "Kürzere Tage, nasses Laub und Halloween: Mit diesen Tipps kommen Hunde, Katzen und kleine Heimtiere sicher und gesund durch den Oktober [&hellip;]"
+excerpt: "Kürzere Tage, nasses Laub und Halloween: Mit diesen Tipps kommen Hunde, Katzen und kleine Heimtiere sicher und gesund durch den Oktober."
 categories:
   - 10
 featured_media: 143

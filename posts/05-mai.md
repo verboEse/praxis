@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:38.000Z"
 status: "publish"
 type: "post"
 slug: "fruehlingsspaziergaenge-und-gartenabenteuer-tipps-fuer-ihr-haustier-im-mai"
-excerpt: "Der Frühling ist in vollem Gange und lädt zu ausgiebigen Spaziergängen und Gartenabenteuer ein. Doch bevor Sie mit Ihrem geliebten Vierbeiner nach draußen gehen, gibt es einiges zu beachten. In diesem Beitrag finden Sie hilfreiche Tipps, um die warme Jahreszeit sicher zu genießen. Vorsicht bei Zecken und Pollen! Mit den steigenden Temperaturen nimmt auch die [&hellip;]"
+excerpt: "Zecken, Pollen und Gefahren im Garten: So genießen Sie den Frühling mit Ihrem Vierbeiner sicher."
 categories:
   - 10
 featured_media: 145

@@ -82,7 +82,7 @@ layout: layouts/base.njk
     <div class="widget latest-posts-widget">
       <h3>Neueste Beiträge</h3>
       <ul>
-        {% for post in collections.posts | reverse | limit(5) %}
+        {% for post in collections.posts | limit(5) %}
           <li><a href="{{ post.url | url }}">{{ post.data.title }}</a></li>
         {% endfor %}
       </ul>

@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:38.000Z"
 status: "publish"
 type: "post"
 slug: "dezember-tipps-schutz-ihrer-kleintiere-vor-kaelte"
-excerpt: "Die Tage werden kürzer, die Nächte frostiger – für Kleintiere wie Kaninchen, Meerschweinchen oder Vögel beginnt jetzt eine herausfordernde Zeit. Damit Ihre tierischen Freunde gesund und glücklich durch die kalte Jahreszeit kommen, haben wir einige wichtige Tipps für Sie zusammengestellt. 1. Das Gehege: Schutz und Komfort Wenn Ihre Tiere im Außenbereich leben, ist ein gut [&hellip;]"
+excerpt: "Die Tage werden kürzer, die Nächte frostiger: So kommen Kaninchen, Meerschweinchen und Vögel gesund durch die kalte Jahreszeit."
 categories:
   - 10
 featured_media: 10

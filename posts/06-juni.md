@@ -5,7 +5,7 @@ modified: "2026-02-20T20:46:39.000Z"
 status: "publish"
 type: "post"
 slug: "tierische-tipps-fuer-den-juni-so-halten-sie-ihre-katze-und-ihren-hund-gesund-und-gluecklich"
-excerpt: "Der Juni ist eine aufregende Zeit für Haustiere und ihre Besitzer, da die warmen Temperaturen und längeren Tage zahlreiche Möglichkeiten für gemeinsame Aktivitäten im Freien bieten. Damit Ihre pelzigen Freunde diese Zeit in vollen Zügen genießen können, haben wir einige praxisnahe Tipps für Sie zusammengestellt. 1. Hydration ist der Schlüssel Mit steigenden Temperaturen ist es [&hellip;]"
+excerpt: "Viel trinken, kühl bleiben und an den Parasitenschutz denken: So kommen Hunde und Katzen gut durch den Juni."
 categories:
   - 10
 featured_media: 146
