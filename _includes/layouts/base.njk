@@ -3,9 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title or site.title }}</title>
+  <title>{% if title and title != site.title %}{{ title }} – {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{{ excerpt or site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | url }}" sizes="48x48">
+  <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | url }}">
+  {# Link preview (WhatsApp, Facebook …) and search engines #}
+  {% set shareImage = '/assets/images/og.jpg' %}
+  {% if featured_media %}{% set shareMedia = media | find(featured_media) %}{% if shareMedia %}{% set shareImage = '/assets/images/' + (shareMedia.url | basename) %}{% endif %}{% endif %}
+  {% if page.url != '/404.html' %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:title" content="{{ title or site.title }}">
+  <meta property="og:description" content="{{ excerpt or site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}{{ shareImage }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {% if page.url == '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": {{ site.title | dump | safe }},
+    "url": {{ site.url | dump | safe }},
+    "image": {{ (site.url + shareImage) | dump | safe }},
+    "telephone": {{ site.contact.phoneInternational | dump | safe }},
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": {{ site.address.street | dump | safe }},
+      "postalCode": {{ site.address.zip | dump | safe }},
+      "addressLocality": {{ site.address.city | dump | safe }},
+      "addressCountry": "DE"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": {{ site.geo.lat }}, "longitude": {{ site.geo.lon }} }
+  }
+  </script>
+  {% endif %}
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +56,10 @@
               <p class="site-tagline">{{ site.owner }}</p>
             </div>
           </div>
+          <a class="header-call" href="tel:{{ site.contact.phoneRaw }}" aria-label="Praxis anrufen: {{ site.contact.phone }}">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>Anrufen</span>
+          </a>
           <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Menü öffnen">
             <span class="menu-toggle-icon" aria-hidden="true">☰</span>
             <span class="menu-toggle-text">Menü</span>
@@ -41,6 +80,7 @@
               </li>
               <li><a href="{{ '/pages/praxis/' | url }}">Praxis</a></li>
               <li><a href="{{ '/pages/anfahrt/' | url }}">Anfahrt</a></li>
+              <li><a href="{{ '/pages/links/' | url }}">Links</a></li>
             </ul>
           </nav>
         </div>
@@ -68,6 +108,6 @@
   <script src="{{ '/assets/js/carousel.js' | url }}"></script>
   <script src="{{ '/assets/js/submenu.js' | url }}"></script>
   <script src="{{ '/assets/js/lightbox.js' | url }}"></script>
-  <script src="{{ '/assets/js/consent.js' | url }}"></script>
+  <script src="{{ '/assets/js/map.js' | url }}"></script>
 </body>
 </html>

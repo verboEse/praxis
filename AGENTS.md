@@ -15,7 +15,9 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 - `assets/`: wird 1:1 kopiert; ein Stylesheet: `assets/css/style.css`
 
 ## Fallstricke
-- Sidebar-Widgets sind in `index.njk`, `page.njk` und `post.njk` dupliziert: immer alle drei ändern.
+- Sidebar-Widgets stehen in `_includes/sidebar-widgets.njk` (eingebunden in `index.njk`, `page.njk`, `post.njk`); Zeiten und Notdienstdaten in `_data/site.json`.
+- `phoneHours` sind Telefonzeiten zur Terminvergabe, keine Sprechzeiten: nie als Sprech- oder Öffnungszeiten bezeichnen, auch nicht in strukturierten Daten.
+- Die 0900-Nummer des Notdienstes nur mit Preisangabe direkt daneben (§ 109 TKG; die Ansage am Telefon genügt nicht).
 - Navigation ist in `base.njk` fest verdrahtet: neue Seiten dort eintragen.
 - `published: false` blendet Posts nur aus Listen/Karussell aus; die Seite bleibt per URL erreichbar.
 - `featured_media` ist eine ID aus `_data/media.json`. Neues Bild: Datei nach `assets/images/`, Eintrag mit neuer ID und deutschem `alt`.
@@ -31,6 +33,7 @@ Statische Website der Kleintierpraxis Versmold (Tierarztpraxis). Eleventy 3, Nun
 - Frontmatter wie in bestehenden Dateien; bei Inhaltsänderungen `modified` aktualisieren.
 - `excerpt` (Karussell, Meta-Description): kurzer, vollständiger Satz ohne HTML-Entities wie `[&hellip;]`.
 - Barrierefreiheit: `ACCESSIBILITY.md` (genau ein `<main>`, nichts Fokussierbares in `aria-hidden`).
-- Datenschutz: Vercel Speed Insights nur nach Einwilligung (`assets/js/consent.js`); neue externe Dienste nur nach Rücksprache.
+- Datenschutz: kein Tracking, keine Cookies. Externe Inhalte erst nach Klick laden (Karte: `.map-consent` + `assets/js/map.js`); neue externe Dienste nur nach Rücksprache und mit Abschnitt in der Datenschutzerklärung.
+- `vercel.json` leitet alte WordPress-URLs weiter; bei geänderten Slugs ergänzen.
 - Feature-Branch (`feat/…`, `fix/…`) + PR gegen `main`, Conventional Commits. Produktion: Vercel; Branch `preview` → GitHub Pages.
 - Größere Änderungen optional per OpenSpec (`openspec/`, Skills in `.github/skills/`).

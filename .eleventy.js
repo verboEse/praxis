@@ -36,6 +36,7 @@ export default function (eleventyConfig) {
 
   // Copy assets to output
   eleventyConfig.addPassthroughCopy("assets");
+  eleventyConfig.addPassthroughCopy("favicon.ico");
 
   // Copy images from _data/media URLs are already referenced
   eleventyConfig.addPassthroughCopy({ "assets/images": "assets/images" });

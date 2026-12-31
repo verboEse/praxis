@@ -1,21 +1,23 @@
 ---
 title: "Impressum"
 date: "2023-12-23T23:08:00.000Z"
-modified: "2024-08-26T12:07:21.000Z"
+modified: "2026-12-29T12:00:00.000Z"
 status: "publish"
 type: "page"
 slug: "impressum"
 excerpt: "Impressum der Kleintierpraxis Versmold: Anschrift, Kontakt und berufsrechtliche Angaben."
 ---
 
+**Angaben gemäß § 5 DDG**
+
 Tierarztpraxis  
-Anne Dreyer-Ciszweski  
+Anne Dreyer-Ciszewski  
 Knetterhauser Straße 26  
 33775 Versmold
 
 Telefon: (0 54 23) 4 39 56 06
 
-eMail: <span id="email-obfuscated">Bitte JavaScript aktivieren</span>
+E-Mail: <span id="email-obfuscated">Bitte JavaScript aktivieren</span>
 <noscript>info [at] kleintierpraxis-versmold.de</noscript>
 <script>
 	(function () {
@@ -33,14 +35,29 @@ eMail: <span id="email-obfuscated">Bitte JavaScript aktivieren</span>
 	})();
 </script>
 
-UStID: 351/5037/2275 (Finanzamt Gütersloh)
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE290916295
 
-Wir gehören zur [Landestierärztekammer Westfalen-Lippe](http://www.tieraerztekammer-wl.de/) (Meyerbeerstr. 21, 48136 Münster) und unterliegen als Tierärzte mit deutscher Approbation der Berufsordnung dieser Kammer.  
-Die Bezeichnung Tierärztin / Tierarzt wurde verliehen in Deutschland. Wir unterliegen der Bundes-Tierärzteordnung (in der Fassung der Bekanntmachung vom 20. November 1981 (BGBl. I S. 1193), die zuletzt durch Artikel 22 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515) geändert worden ist).
+### Berufsrechtliche Angaben
+
+Gesetzliche Berufsbezeichnung: Tierärztin, verliehen in der Bundesrepublik Deutschland
+
+Zuständige Kammer und Berufsaufsicht:  
+[Tierärztekammer Westfalen-Lippe](https://www.tieraerztekammer-wl.de/), Körperschaft des öffentlichen Rechts, Meyerbeerstr. 21, 48163 Münster
+
+Es gelten folgende berufsrechtliche Regelungen:
+
+*   [Bundes-Tierärzteordnung (BTÄO)](https://www.gesetze-im-internet.de/bt_o/)
+*   [Heilberufsgesetz Nordrhein-Westfalen (HeilBerG NRW)](https://recht.nrw.de/lrgv/gesetz/09022024-heilberufsgesetz-heilberg/)
+*   [Berufsordnung der Tierärztekammer Westfalen-Lippe (PDF)](https://www.tieraerztekammer-wl.de/fileadmin/user_upload/tak/02_Fuer_Tieraerzte/02.6_Rechtsgrundlagen/Berufsordnung_vom_01.12.2021_Inkraft_01.02.2022_neue_Adresse.pdf)
+*   [Gebührenordnung für Tierärztinnen und Tierärzte (GOT)](https://www.gesetze-im-internet.de/got_2022/)
+
+### Verantwortlich für redaktionelle Inhalte
+
+Anne Dreyer-Ciszewski, Anschrift wie oben (§ 18 Abs. 2 MStV)
 
 ### Haftung für Inhalte
 
-Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich.
 
 ### Haftung für Links
 
@@ -54,9 +71,9 @@ Downloads und Kopien dieser Seite sind nur für den privaten, nichtkommerziellen
 
 ### Datenschutz
 
-Soweit auf diesen Seiten personenbezogene Daten (beispielsweise Namen, Anschrift oder Email-Adresse) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis.
+Wie wir personenbezogene Daten verarbeiten, steht in unserer [Datenschutzerklärung](/pages/datenschutzerklaerung/).
 
-Die Nutzung der Angebote und Dienste ist, soweit möglich, stets ohne Angaben personenbezogener Daten möglich. Der Nutzung von im Rahmen der Impressumpflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationen wird hiermit ausdrücklich widersprochen.
+Der Nutzung von im Rahmen der Impressumpflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationen wird hiermit ausdrücklich widersprochen.
 
 Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails vor.
 

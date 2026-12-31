@@ -118,6 +118,10 @@ body {
   border-bottom-color: #8f3131;
 }
 
+.nav-menu > li > a {
+  white-space: nowrap;
+}
+
 .submenu-indicator {
   font-size: 0.8rem;
 }
@@ -335,7 +339,7 @@ a[href^="tel:"]:focus {
   text-align: center;
   font-size: 1.3rem;
   font-weight: bold;
-  margin: 1rem 0;
+  margin: 1rem 0 0.25rem;
   color: #333;
 }
 
@@ -348,12 +352,45 @@ a[href^="tel:"]:focus {
   text-decoration: underline;
 }
 
+.widget ul.hours-list {
+  margin-bottom: 0.75rem;
+}
+
+.widget ul.hours-list:last-child {
+  margin-bottom: 0;
+}
+
+.widget ul.hours-list li {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 1.6;
+}
+
+/* aligned with the text behind the contact icons */
+.phone-hours {
+  margin-left: 2rem;
+}
+
+.widget .phone-hours-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* § 109 TKG: the price has to be clearly visible next to the 0900 number */
+.widget .emergency-price {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
 .emergency-note {
   text-align: center;
   font-size: 0.85rem;
   color: #666;
   font-style: italic;
-  margin-top: 0.5rem;
+  margin-top: 0;
 }
 
 /* Posts Grid */
@@ -627,6 +664,14 @@ a[href^="tel:"]:focus {
   border-bottom: 2px solid #eee;
 }
 
+/* Long German compounds must not widen narrow screens */
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
 .post-header h1,
 .page-header h1 {
   font-size: 2.5rem;
@@ -815,6 +860,8 @@ footer {
 
 .footer-text {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
   gap: 1rem;
   color: #666;
@@ -836,13 +883,72 @@ footer {
 }
 
 .footer-logo {
+  max-width: 100%;
   max-height: 60px;
   width: auto;
   height: auto;
 }
 
+/* Call button in the header, phones only */
+.header-call {
+  display: none;
+}
+
+/* Map: loaded only after a click */
+.map-consent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 320px;
+  margin: 1.5rem 0 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.map-consent-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #8f3131;
+  border-radius: 6px;
+  background: #8f3131;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.map-consent-btn:hover,
+.map-consent-btn:focus-visible {
+  background: #6f2525;
+  border-color: #6f2525;
+}
+
+.map-frame {
+  display: block;
+  width: 100%;
+  height: 420px;
+  margin: 1.5rem 0 1rem;
+  border: 0;
+}
+
+/* Six menu entries need less padding on narrower screens */
+@media (min-width: 769px) and (max-width: 1199px) {
+  .logo-area { gap: 0.75rem; }
+  .logo { height: 56px; }
+  .site-title { font-size: 1.25rem; }
+  .site-tagline { font-size: 0.85rem; }
+  .nav-menu a { padding: 0.75rem 0.6rem; }
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
+  :root {
+    --header-vertical-padding: 0.75rem;
+  }
   .header-content {
     flex-wrap: wrap;
   }
@@ -851,9 +957,8 @@ footer {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    margin-left: auto;
-    margin-top: 0.5rem;
-    padding: 0.6rem 0.9rem;
+    margin-left: 0.5rem;
+    padding: 0.6rem 0.8rem;
     border: 1px solid #d8d8d8;
     border-radius: 6px;
     background: #fff;
@@ -898,21 +1003,43 @@ footer {
   }
 
   .logo-area {
-    flex-direction: column;
-    text-align: center;
-    gap: 1rem;
+    flex: 1;
+    min-width: 0;
+    gap: 0.6rem;
   }
 
   .logo {
-    height: 60px;
+    height: 44px;
   }
 
   .site-title {
-    font-size: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.25;
   }
 
-  .logo-text {
-    display: none;
+  .site-tagline {
+    margin: 0;
+    font-size: 0.8rem;
+  }
+
+  /* two classes, so that the global a[href^="tel:"] colour does not win */
+  .site-header .header-call {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: 0.5rem;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    background: #8f3131;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .site-header .header-call:hover,
+  .site-header .header-call:focus {
+    background: #6f2525;
+    color: #fff;
   }
 
   .nav-menu {
@@ -974,6 +1101,20 @@ footer {
   .footer-content {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-call span,
+  .menu-toggle-text {
+    display: none;
+  }
+
+  .header-call,
+  .menu-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
   }
 }
 
@@ -1166,99 +1307,5 @@ footer {
     top: 10px;
     right: 15px;
     font-size: 2.5rem;
-  }
-}
-
-/* Consent Banner */
-#consent-banner {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: #fff;
-  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
-  z-index: 1000;
-  padding: 1.5rem;
-  border-top: 3px solid #8f3131;
-}
-
-.consent-content {
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-#consent-title {
-  margin: 0 0 0.75rem 0;
-  font-size: 1.25rem;
-  color: #8f3131;
-}
-
-#consent-message {
-  margin: 0 0 1.25rem 0;
-  color: #333;
-  line-height: 1.6;
-}
-
-.consent-buttons {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.consent-btn {
-  padding: 0.75rem 1.5rem;
-  border: none;
-  border-radius: 4px;
-  font-size: 1rem;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-  font-weight: 500;
-}
-
-.consent-btn-primary {
-  background-color: #8f3131;
-  color: #fff;
-}
-
-.consent-btn-primary:hover,
-.consent-btn-primary:focus {
-  background-color: #6d2525;
-}
-
-.consent-btn-secondary {
-  background-color: #f0f0f0;
-  color: #333;
-  border: 1px solid #ccc;
-}
-
-.consent-btn-secondary:hover,
-.consent-btn-secondary:focus {
-  background-color: #e0e0e0;
-}
-
-.consent-btn:focus {
-  outline: 2px solid #8f3131;
-  outline-offset: 2px;
-}
-
-@media (max-width: 768px) {
-  #consent-banner {
-    padding: 1rem;
-  }
-
-  #consent-title {
-    font-size: 1.1rem;
-  }
-
-  #consent-message {
-    font-size: 0.95rem;
-  }
-
-  .consent-buttons {
-    flex-direction: column;
-  }
-
-  .consent-btn {
-    width: 100%;
   }
 }

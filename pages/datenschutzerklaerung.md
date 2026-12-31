@@ -1,7 +1,7 @@
 ---
 title: "Datenschutzerklärung"
 date: "2024-01-01T16:49:36.000Z"
-modified: "2024-08-26T12:07:21.000Z"
+modified: "2026-12-29T12:00:00.000Z"
 status: "publish"
 type: "page"
 slug: "datenschutzerklaerung"
@@ -9,7 +9,7 @@ slug: "datenschutzerklaerung"
 
 In dieser Datenschutzerklärung informieren wir Sie über die Verarbeitung Ihrer personenbezogenen Daten.
 
-Sofern Sie Ihre Datenschutzeinstellungen ändern möchten (Einwilligungen erteilen oder bereits erteilte Einwilligungen widerrufen), klicken Sie <a href="javascript:void(0);" onclick="window.ConsentManager && window.ConsentManager.resetConsent(); return false;" title="Datenschutzeinstellungen öffnen">hier</a> um Ihre Einstellungen zu ändern.
+Wir setzen selbst keine Cookies ein und verwenden keine Analyse- oder Tracking-Dienste. Inhalte anderer Anbieter laden wir nur, wenn Sie dem ausdrücklich zustimmen.
 
 ## Verantwortlich
 
@@ -33,20 +33,21 @@ Zum Zweck der Überwachung der technischen Funktion und zur Erhöhung der Betrie
 
 Die Rechtsgrundlage für die Datenverarbeitung ist das berechtigte Interesse (unbedingte technische Notwendigkeit eines Server Log Files als grundlegende Datenbasis zur Fehleranalyse und für Sicherheitsmaßnahmen im Rahmen des durch Ihren Aufruf ausdrücklich gewünschten Dienstes „Website“) gemäß Art. 6 Abs. 1 lit. f DSGVO.
 
-## Analysedienste
+<h2 id="kartendienst">Kartendienst OpenStreetMap</h2>
 
+Auf der Seite „Anfahrt“ können Sie eine interaktive Karte laden. Anbieter ist die OpenStreetMap Foundation (OSMF), St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich.
 
-### Vercel Speed Insights
+**Keine Übertragung ohne Ihre Einwilligung:** Beim Aufruf der Seite sehen Sie zunächst nur einen Platzhalter. Erst wenn Sie auf „Karte laden“ klicken, ruft Ihr Browser die Karte bei der OSMF ab.
 
-Zur Analyse der technischen Performance unserer Website nutzen wir Vercel Speed Insights (Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA).
+**Verarbeitete Daten:** Dabei werden insbesondere Ihre IP-Adresse, Angaben zu Browser, Gerät und Betriebssystem, die verweisende Website, Datum und Uhrzeit sowie die abgerufenen Kartenausschnitte an die OSMF übermittelt. Die OSMF kann Cookies auf Ihrem Gerät speichern. Zweck ist, Ihnen die Lage unserer Praxis anzuzeigen.
 
-Dabei werden insbesondere technische Nutzungs- und Leistungsdaten (z. B. aufgerufene Seite, Browser-/Geräteinformationen, Performance-Kennzahlen wie Ladezeiten und Web Vitals) verarbeitet, um die Stabilität und Geschwindigkeit unserer Website zu verbessern.
+**Rechtsgrundlage:** Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie ist freiwillig. Ohne Einwilligung können Sie unsere Website uneingeschränkt nutzen; unsere Anschrift steht auf der Seite.
 
-Je nach technischer Ausgestaltung kann eine Verarbeitung auch in Drittländern (insbesondere den USA) stattfinden.
+**Übermittlung in Drittländer:** Für das Vereinigte Königreich liegt ein Angemessenheitsbeschluss der Europäischen Kommission vor (Art. 45 DSGVO). Die OSMF liefert die Karte über ein weltweit verteiltes Netzwerk (Content Delivery Network) aus. Dabei können Daten auch in Länder gelangen, für die kein Angemessenheitsbeschluss gilt. Für Empfänger in den USA gilt er nur, wenn sie nach dem EU-US Data Privacy Framework zertifiziert sind. Ohne einen solchen Beschluss kann nicht ausgeschlossen werden, dass Behörden auf die Daten zugreifen, ohne dass Ihnen wirksame Rechtsbehelfe zustehen. Mit dem Klick auf „Karte laden“ willigen Sie ausdrücklich auch in diese Übermittlung ein (Art. 49 Abs. 1 lit. a DSGVO).
 
-Die Verarbeitung erfolgt ausschließlich auf Grundlage Ihrer ausdrücklichen Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO. Ohne Ihre Einwilligung werden keine Daten an Vercel übermittelt. Ihre Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie Ihre <a href="javascript:void(0);" onclick="window.ConsentManager && window.ConsentManager.resetConsent(); return false;" title="Datenschutzeinstellungen ändern">Datenschutzeinstellungen</a> ändern.
+**Widerruf und Speicherung:** Wir speichern Ihre Entscheidung nicht. Die Einwilligung gilt nur für den aktuellen Seitenaufruf: Laden Sie die Seite neu oder verlassen Sie sie, wird die Karte erst nach einem erneuten Klick wieder geladen. Sie können Ihre Einwilligung auf diese Weise jederzeit mit Wirkung für die Zukunft widerrufen. Von der OSMF gesetzte Cookies können Sie in den Einstellungen Ihres Browsers löschen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.
 
-Ihre Entscheidung wird lokal in Ihrem Browser (localStorage) gespeichert und gilt nur für dieses Gerät und diesen Browser.
+Wie lange die OSMF Daten speichert und welche Rechte Sie ihr gegenüber haben, beschreibt deren [Datenschutzerklärung](https://osmfoundation.org/wiki/Privacy_Policy). Folgen Sie dem Link „Standort auf openstreetmap.org öffnen“, verlassen Sie unsere Website; dann gilt allein die Erklärung der OSMF.
 
 ## Widerspruchsrecht
 
@@ -60,9 +61,7 @@ Die Rechtmäßigkeit der bis zum Widerspruch verarbeiteten Daten wird durch den 
 
 ## Widerrufsrecht
 
-Sie haben das Recht eine bereits erteilte Einwilligung jederzeit zu widerrufen, indem Sie die <a href="javascript:void(0);" onclick="window.ConsentManager && window.ConsentManager.resetConsent(); return false;" title="Datenschutzeinstellungen ändern">Datenschutzeinstellungen</a> ändern.
-
-Im Fall der Einwilligung in den Erhalt elektronischer Werbung kann der Widerruf Ihrer Einwilligung durch Klick auf den Abmeldelink erfolgen. In diesem Fall wird eine Verarbeitung, sofern keine andere Rechtsgrundlage besteht, eingestellt.
+Sie haben das Recht, eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen. Eine Einwilligung holen wir nur für den <a href="#kartendienst">Kartendienst</a> ein; dort ist der Widerruf beschrieben.
 
 Die Rechtmäßigkeit der bis zum Widerruf verarbeiteten Daten wird durch den Widerruf nicht berührt.
 
@@ -72,4 +71,4 @@ Sie haben zudem das Recht auf Auskunft, Berichtigung, Löschung und Einschränku
 
 Soweit die Rechtsgrundlage der Verarbeitung Ihrer personenbezogenen Daten in Ihrer Einwilligung oder in einem mit Ihnen abgeschlossenen Vertrag besteht, haben Sie überdies das Recht auf Datenübertragbarkeit.
 
-Weiters haben Sie das Recht auf Beschwerde bei der Aufsichtsbehörde. Nähere Informationen zu den Aufsichtsbehörden in der Europäischen Union finden Sie [hier](https://ec.europa.eu/justice/article-29/structure/data-protection-authorities/index_en.htm "Datenschutzbehörden").
+Außerdem haben Sie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO). Für uns zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf, [www.ldi.nrw.de](https://www.ldi.nrw.de/).
