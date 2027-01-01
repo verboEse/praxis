@@ -9,7 +9,7 @@ excerpt: "Silvesterreste, Streusalz und lange Dunkelheit: Mit diesen Tipps komme
 categories:
   - 10
 featured_media: 143
-published: false
+published: true
 ---
 
 Liebe Tierfreunde,

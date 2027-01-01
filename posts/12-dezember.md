@@ -9,7 +9,7 @@ excerpt: "Die Tage werden kürzer, die Nächte frostiger: So kommen Kaninchen, M
 categories:
   - 10
 featured_media: 10
-published: true
+published: false
 ---
 
 Die Tage werden kürzer, die Nächte frostiger – für Kleintiere wie Kaninchen, Meerschweinchen oder Vögel beginnt jetzt eine herausfordernde Zeit. Damit Ihre tierischen Freunde gesund und glücklich durch die kalte Jahreszeit kommen, haben wir einige wichtige Tipps für Sie zusammengestellt.
